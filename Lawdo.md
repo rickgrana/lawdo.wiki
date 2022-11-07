@@ -11,3 +11,6 @@ Atualmente não há qualquer custo envolvido no lawdo. Eventualmente, podem ser 
 ## Garantia
 Sendo gratuito, **lawdo não oferece qualquer tipo de garantia**. Ao utilizar o lawdo, você declara estar ciente disto e que está utilizando o sistema por sua conta e risco.
 Então, **não utilize o lawdo como um backup de fotos ou dados dos exames ou laudos**.
+
+## Acesso
+O lawdo está publicamente disponível em [https://periam.firebaseapp.com/home](https://periam.firebaseapp.com/home)
