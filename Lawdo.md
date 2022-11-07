@@ -13,8 +13,8 @@ Sendo gratuito, **lawdo não oferece qualquer tipo de garantia**. Ao utilizar o 
 
 Então, **não utilize o lawdo como um backup de fotos ou dados dos exames ou laudos**.
 
-Lawdo também é destinado a apenas auxiliar a emissão de laudos, devendo este ser revisado e completado por um perito criminal.
-Portanto, o Lawdo não pode ser responsabilizado por qualquer conteúdo gerado pela ferramenta.
+Lawdo também é destinado a apenas auxiliar a emissão de laudos, devendo este ser **revisado e completado por um perito criminal**.
+Portanto, o **Lawdo não pode ser responsabilizado por qualquer conteúdo gerado pela ferramenta**.
 
 ## Acesso
 O lawdo está publicamente disponível em [https://periam.firebaseapp.com](https://periam.firebaseapp.com)
