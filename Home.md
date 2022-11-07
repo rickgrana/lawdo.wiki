@@ -14,6 +14,7 @@ Acesse aqui o [tutorial do sistema](https://github.com/rickgrana/lawdo/wiki/Tuto
 ## Tipos de Laudo
 Atualmente, o lawdo está programado para emissão de laudos de **locais de crime contra a vida**, porém, pode ser aproveitado para emissão de outros tipos de laudo.
 
+
 ## Custo
 Atualmente não há qualquer custo envolvido no lawdo. Eventualmente, podem ser criadas algumas funcionalidades pagas no futuro, porém as atuais não serão eventualmente bloqueadas.
 
