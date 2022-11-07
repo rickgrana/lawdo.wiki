@@ -15,3 +15,6 @@ Para entrar no sistema, clique em _Entrar_. No popup aberto, acesse a conta Gmai
 # Saindo do sistema
 Caso deseje desconectar sua conta da aplicação, acesse o Menu _Conta_ e então no botão _Sair_.
 
+# Informações da Conta
+Ao acessar o menu Conta, você editará seus dados que a aplicação utilizará para a devida emissão do laudo.  
+Ao final da edição, clique no botão _Salvar_.
