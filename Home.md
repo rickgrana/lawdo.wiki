@@ -2,6 +2,9 @@ Seja bem-vindo ao Lawdo.
 
 O lawdo é um Progressive Web Application (PWA) destinado a auxiliar a emissão de laudos periciais.
 
+
+Preencha os dados do exame/ocorrência, insira as fotos e o sistema gerará um laudo em formato .DOCX formatado para revisão e finalização por parte do perito.
+
 ## Acesso
 O lawdo está publicamente disponível em [https://periam.firebaseapp.com](https://periam.firebaseapp.com)
 
