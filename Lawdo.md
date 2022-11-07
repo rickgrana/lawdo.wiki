@@ -13,7 +13,7 @@ Sendo gratuito, **lawdo não oferece qualquer tipo de garantia**. Ao utilizar o 
 Então, **não utilize o lawdo como um backup de fotos ou dados dos exames ou laudos**.
 
 ## Acesso
-O lawdo está publicamente disponível em [https://periam.firebaseapp.com/home](https://periam.firebaseapp.com/home)
+O lawdo está publicamente disponível em [https://periam.firebaseapp.com](https://periam.firebaseapp.com)
 
 ## Tutorial
 Acesse aqui o tutorial do sistema
