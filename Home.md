@@ -29,5 +29,8 @@ Portanto, o **Lawdo não pode ser responsabilizado por qualquer conteúdo gerado
 ## Privacidade
 Todos os dados inseridos estão protegidos na plataforma Google, não sendo possível um usuário acessar os dados de outro. 
 Nenhuma senha ou laudo é armazenado no sistema.
+
 A autenticação via gmail apenas visa conferir a autenticidade do usuário e permitir que acesse a plataforma Google da aplicação, sem que esta precise armazenar alguma senha do usuário.
+
+Caso deseje não mais ter seus dados no sistema, entre em contato.
 
