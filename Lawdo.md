@@ -14,3 +14,6 @@ Então, **não utilize o lawdo como um backup de fotos ou dados dos exames ou la
 
 ## Acesso
 O lawdo está publicamente disponível em [https://periam.firebaseapp.com/home](https://periam.firebaseapp.com/home)
+
+## Tutorial
+Acesse aqui o tutorial do sistema
