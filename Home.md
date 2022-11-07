@@ -20,4 +20,4 @@ Portanto, o **Lawdo não pode ser responsabilizado por qualquer conteúdo gerado
 O lawdo está publicamente disponível em [https://periam.firebaseapp.com](https://periam.firebaseapp.com)
 
 ## Tutorial
-Acesse aqui o tutorial do sistema
+Acesse aqui o [tutorial do sistema](https://github.com/rickgrana/lawdo/wiki/Tutorial)
