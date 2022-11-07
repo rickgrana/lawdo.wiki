@@ -18,3 +18,4 @@ Caso deseje desconectar sua conta da aplicação, acesse o Menu _Conta_ e então
 ## Informações da Conta
 Ao acessar o menu Conta, você editará seus dados que a aplicação utilizará para a devida emissão do laudo.  
 Ao final da edição, clique no botão _Salvar_.
+![Captura de Tela 2022-11-07 às 00 28 54](https://user-images.githubusercontent.com/15691356/200226906-9101a59e-1174-45ad-aa9a-cae56a5e159a.png)
