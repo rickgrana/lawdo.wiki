@@ -3,6 +3,9 @@ A plataforma pode ser acessada por qualquer navegador em [https://periam.firebas
 
 Embora otimizado para utilização por dispositivos móveis, a aplicação atualmente está mais funcional para utilização em notebooks e PCs.
 
+![Captura de Tela 2022-11-07 às 00 23 09](https://user-images.githubusercontent.com/15691356/200226116-40b2c664-c137-4e31-af46-42466f7a9b5f.png)
+
+
 # Login
 Como utiliza recursos da plataforma Google, o Lawdo exige autenticação usando um email do Google (GMAIL).
 
